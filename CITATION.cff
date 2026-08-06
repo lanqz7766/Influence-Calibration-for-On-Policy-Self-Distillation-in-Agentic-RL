@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "Trust Is Not Enough: Influence Calibration for On-Policy Self-Distillation in Agentic RL"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Lan
+    given-names: Qizhen
+  - family-names: Xiao
+    given-names: Xi
+  - family-names: Guan
+    given-names: Xiangchen
+  - family-names: Fan
+    given-names: Mengchen
+  - family-names: Lin
+    given-names: Moule
+  - family-names: Choi
+    given-names: Jung Im
+  - family-names: Zhu
+    given-names: Lijing
